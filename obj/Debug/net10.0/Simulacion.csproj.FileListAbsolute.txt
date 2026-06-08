@@ -1,0 +1,14 @@
+C:\Users\antho\OneDrive\Desktop\Variados\Tares prog\Simulacion\bin\Debug\net10.0\Simulacion.exe
+C:\Users\antho\OneDrive\Desktop\Variados\Tares prog\Simulacion\bin\Debug\net10.0\Simulacion.deps.json
+C:\Users\antho\OneDrive\Desktop\Variados\Tares prog\Simulacion\bin\Debug\net10.0\Simulacion.runtimeconfig.json
+C:\Users\antho\OneDrive\Desktop\Variados\Tares prog\Simulacion\bin\Debug\net10.0\Simulacion.dll
+C:\Users\antho\OneDrive\Desktop\Variados\Tares prog\Simulacion\bin\Debug\net10.0\Simulacion.pdb
+C:\Users\antho\OneDrive\Desktop\Variados\Tares prog\Simulacion\obj\Debug\net10.0\Simulacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\antho\OneDrive\Desktop\Variados\Tares prog\Simulacion\obj\Debug\net10.0\Simulacion.AssemblyInfoInputs.cache
+C:\Users\antho\OneDrive\Desktop\Variados\Tares prog\Simulacion\obj\Debug\net10.0\Simulacion.AssemblyInfo.cs
+C:\Users\antho\OneDrive\Desktop\Variados\Tares prog\Simulacion\obj\Debug\net10.0\Simulacion.csproj.CoreCompileInputs.cache
+C:\Users\antho\OneDrive\Desktop\Variados\Tares prog\Simulacion\obj\Debug\net10.0\Simulacion.dll
+C:\Users\antho\OneDrive\Desktop\Variados\Tares prog\Simulacion\obj\Debug\net10.0\refint\Simulacion.dll
+C:\Users\antho\OneDrive\Desktop\Variados\Tares prog\Simulacion\obj\Debug\net10.0\Simulacion.pdb
+C:\Users\antho\OneDrive\Desktop\Variados\Tares prog\Simulacion\obj\Debug\net10.0\Simulacion.genruntimeconfig.cache
+C:\Users\antho\OneDrive\Desktop\Variados\Tares prog\Simulacion\obj\Debug\net10.0\ref\Simulacion.dll
