@@ -4,6 +4,8 @@ using System.Threading;
 
 namespace MonoprocesadorSimulacion
 {
+
+    // Anthony Urbaez - 2023-134
     public class Tarea
     {
         public string Nombre { get; set; }
